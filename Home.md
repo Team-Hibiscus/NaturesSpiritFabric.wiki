@@ -14,10 +14,12 @@ Nature's Spirit is a mod which expands world generation with new biomes, blocks,
 
 ## Links
 
-[![Twitter Icon](https://cdn.discordapp.com/attachments/720351099789246546/1145980307158356010/Twitter_Icon.png)](https://twitter.com/eko0087)[![Discord Icon](https://cdn.discordapp.com/attachments/720351099789246546/1145980307393216522/Discord_Icon.png)](https://discord.gg/T6X8KGyt5C)
+[Twitter](https://twitter.com/eko0087)  
+[Discord](https://discord.gg/T6X8KGyt5C)  
+[Crowdin](https://crowdin.com/project/natures-spirit)
 
 ## Translations
-For translating Nature's Spirit, we have setup a [Crowdin](https://crowdin.com/project/natures-spirit) project which is easy to use and developed for translating this project :)
+For translating Nature's Spirit, we have setup a [Crowdin](https://crowdin.com/project/natures-spirit) project which is easy to use and developed for translating.
 
 
 |Lang|Translator|Social|
@@ -28,7 +30,3 @@ For translating Nature's Spirit, we have setup a [Crowdin](https://crowdin.com/p
 |es_mx|Heavenly|[HendersonHens](https://twitter.com/HendersonHens)|
 |fr_fr|Arbazzu|[aroubadzu](https://twitter.com/aroubadzu "Arbz Twitter")|
 |zh_tw|Ovich|ovichthemarten|
-
-## Credits
-
-Bonsai: Discord: ceasingbonsai17 For Certain Textures
