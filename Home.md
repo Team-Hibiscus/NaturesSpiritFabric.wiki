@@ -1,4 +1,4 @@
-## Welcome to the Nature's Spirit Wiki!
+# Welcome to the Nature's Spirit Wiki!
 
 ![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/2e7773a5-8e51-4f31-814b-8010ef926aca)
 
