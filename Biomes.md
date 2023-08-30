@@ -8,11 +8,19 @@ Featuring Aspen Trees, Flaxen Ferns, and Marigold Flowers
 ## Golden Wilds  
 This biome is a sparse version of the Maple Woodlands with clumped Maple Trees and much free flat space.
 
+![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/e6a39079-5b52-471e-8e20-1e5511110c0e)
+
 ## Maple Woodlands  
-![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/e91ef060-3ad6-4ac3-a882-e101fc8a3d67)
+![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/c07a9879-9b3c-4cc1-b550-16290b58381d)
+
 
 ## Marigold Meadows  
 This biome is a flowering version of the Golden Fields, lots of Marigold Flowers generate here.
+
+## Fir Forest
+This biome includes a dense forest of Fir Trees.
+
+![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/0ead9c1a-d7b9-4731-819e-68ead1884352)
 
 
 # Desert Biomes  
@@ -20,6 +28,8 @@ These biomes typically generate together aside from Wooded badlands.
 
 ## Blooming Dunes 
 This Biome is a flowering version of the Lively Dunes biome. 
+
+![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/bb648480-e595-4739-8b9c-38de0eba9843)
 
 ## Lively Dunes  
 This biome has sandy soil covering the floor, it features Joshua trees, kaolin, lots of cactus, and a Desert Turnip which can be found and eaten.
@@ -29,6 +39,8 @@ This biome has sandy soil covering the floor, it features Joshua trees, kaolin, 
 ## Stratified Desert  
 This biome is a taller plateau version of Lively Dunes featuring clay layers alongside everything else.
 
+![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/2d1d8c15-857b-4b24-b952-7ad69c2a6c88)
+
 ## Adobe Villages  
 These are villages which generate in any of the 4 previously mentioned biomes made with Kaolin.
 
@@ -37,7 +49,7 @@ These are villages which generate in any of the 4 previously mentioned biomes ma
 ## Wooded Badlands  
 Now Feature Fir Trees!
 
-![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/6e7ea10a-b69d-48d7-b7e1-e57efbed26a0)
+![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/5a0fa47a-216e-4f98-811e-c113921ad81a)
 
 
 # Wetland Biomes  
@@ -49,7 +61,7 @@ A version of the Marsh with Bamboo.
 ## Marsh  
 A version of the swamp without trees and with Sedge Grass.
 
-![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/415271f7-b10a-41d6-a711-9818732ba2df)
+![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/7efbb208-30e1-449f-b3f5-f022898a4ee4)
 
 ## Swamp  
 Now with Willow Trees, Cattails, Lotus flowers, and ponds upon the surface.
@@ -75,6 +87,8 @@ These biomes generate together and feature a kaolin-terracotta layer, cypress tr
 ## Carnation Fields  
 A version of Cypress Fields with Carnations
 
+![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/a40a8c26-4697-4bef-b99c-5f5bef7a7fce)
+
 ## Lavender Fields  
 A version of Cypress Fields with Lavender and Foxgloves
 
@@ -89,13 +103,15 @@ A version of Cypress Fields with Lavender and Foxgloves
 ## White Cliffs  
 A biome with Chalk as its main core, spawns typically near coasts of high elevation.
 
-![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/e98e8037-69e9-4ab7-a1fd-c21f1b5bbd7e)
+![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/049729a5-d16f-4d97-9d10-1fbd2a772055)
 
 
 # Misc Biomes  
 
 ## Sugi Forest  
 A biome with Sugi Trees and scattered boulders.
+
+![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/93be068d-6434-464d-85b2-65a495132164)
 
 ## Redwood Forests
 A biome with Redwood Trees and scattered rocks.
