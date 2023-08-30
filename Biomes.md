@@ -5,7 +5,7 @@ Featuring Aspen Trees, Flaxen Ferns, and Marigold Flowers
 
 ![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/07c10c3b-e3a7-4665-ab0e-46ceddbd470a)
 
-## Golden Fields  
+## Golden Wilds  
 This biome is a sparse version of the Maple Woodlands with clumped Maple Trees and much free flat space.
 
 ## Maple Woodlands  
