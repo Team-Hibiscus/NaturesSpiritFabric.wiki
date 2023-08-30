@@ -30,4 +30,4 @@ For translating Nature's Spirit, we have setup a [Crowdin](https://crowdin.com/p
 |es_es|Heavenly|[HendersonHens](https://twitter.com/HendersonHens)|
 |es_mx|Heavenly|[HendersonHens](https://twitter.com/HendersonHens)|
 |fr_fr|Arbazzu|[aroubadzu](https://twitter.com/aroubadzu "Arbz Twitter")|
-|zh_tw|Ovich|ovichthemarten|
+|zh_tw|Ovich|[OvichTheMarten](https://twitter.com/OvichTheMarten)|
