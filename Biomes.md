@@ -58,6 +58,8 @@ These biomes typically generate together aside from Wisteria Forests.
 ## Bamboo Wetlands  
 A version of the Marsh with Bamboo.
 
+![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/d1a169f3-fdc6-4f59-880c-17e7ddfc5326)
+
 ## Marsh  
 A version of the swamp without trees and with Sedge Grass.
 
