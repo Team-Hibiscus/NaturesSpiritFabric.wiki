@@ -1,6 +1,7 @@
 # Welcome to the Nature's Spirit Wiki!
 
-![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/2e7773a5-8e51-4f31-814b-8010ef926aca)
+![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/b8115b75-3ed2-4e33-87df-d98e21364202)
+
 
 ## Mod Info
 Nature's Spirit is a mod which expands world generation with new biomes, blocks, and features!  
