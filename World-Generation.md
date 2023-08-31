@@ -119,3 +119,5 @@ A biome with Sugi Trees and scattered boulders.
 A biome with Redwood Trees and scattered rocks.
 
 ![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/8552d115-bf16-4dae-8f73-55ade34acdcc)
+
+Credits to https://twitter.com/EvokerGuy for some of the screenshots
