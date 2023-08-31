@@ -11,7 +11,7 @@ Nature's Spirit is a mod which expands world generation with new biomes, blocks,
 ## Having Trouble Locating a Biome?
 - Make sure you have the latest version of [Terrablender](https://modrinth.com/mod/terrablender) enabled
 - Try teleporting ~10000 blocks then use the locate command, (certain biomes spawn very rarely)
-- Open the configs folder in .minecraft and edit the Terrablender config file and increase region size
+- Optionally open the configs folder in .minecraft and edit the Terrablender config file and increase region size
 
 ## Links
 
