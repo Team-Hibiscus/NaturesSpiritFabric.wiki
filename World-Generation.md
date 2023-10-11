@@ -64,6 +64,16 @@ Now Feature Fir Trees!
 
 ![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/5a0fa47a-216e-4f98-811e-c113921ad81a)
 
+## Drylands
+A pink sand desert with sparse scorched grass and Ghaf trees.
+
+![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/2fc318b2-e47c-452c-9cfa-8960e230edda)
+
+## Wooded Drylands
+A biome featuring sandy soil, Ghaf trees, and pink sandstone based off India, Iran, Pakistan, and Afghanistan.
+
+![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/3e858d38-a25d-4427-aa80-762213c7763c)
+
 
 # Wetland Biomes  
 These biomes typically generate together aside from Wisteria Forests.
