@@ -17,10 +17,23 @@ This biome is a sparse version of the Maple Woodlands with clumped Maple Trees a
 ## Marigold Meadows  
 This biome is a flowering version of the Golden Fields, lots of Marigold Flowers generate here.
 
-## Fir Forest
-This biome includes a dense forest of Fir Trees.
+# Coniferous Biomes
+These biomes have pointy trees similar to the taiga.
 
-![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/0ead9c1a-d7b9-4731-819e-68ead1884352)
+## Fir Forest
+This biome takes inspiration from American Fir trees.
+
+![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/6e788e19-7059-4a86-814e-3a6eec979d3a)
+
+## Prairie
+This is a sparse version of the Fir Forest featuring frigid grass.
+
+![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/1814ea09-ceed-4c1c-a9db-fdaa896c45c3)
+
+## Redwood Forests
+A biome with Redwood Trees and scattered rocks.
+
+![2023-10-11_14 23 56](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/a6f69141-18ba-4129-9792-9efe3a96cc9c)
 
 
 # Desert Biomes  
@@ -29,7 +42,7 @@ These biomes typically generate together aside from Wooded badlands.
 ## Blooming Dunes 
 This Biome is a flowering version of the Lively Dunes biome. 
 
-![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/bb648480-e595-4739-8b9c-38de0eba9843)
+![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/3b1df75d-6343-4d9d-a7ee-224ff5975828)
 
 ## Lively Dunes  
 This biome has sandy soil covering the floor, it features Joshua trees, kaolin, lots of cactus, and a Desert Turnip which can be found and eaten.
@@ -115,9 +128,5 @@ A biome with Sugi Trees and scattered boulders.
 
 ![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/93be068d-6434-464d-85b2-65a495132164)
 
-## Redwood Forests
-A biome with Redwood Trees and scattered rocks.
-
-![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/8552d115-bf16-4dae-8f73-55ade34acdcc)
 
 Credits to https://twitter.com/EvokerGuy for some of the screenshots
