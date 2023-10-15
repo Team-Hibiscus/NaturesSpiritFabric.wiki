@@ -1,6 +1,6 @@
 Within the Nature's Spirit Config, there is an option for config editing region weights, each region contains a certain set of biomes.
 
-##Terra Ferax
+## Terra Ferax
 
 Based of the Americas
 
@@ -13,7 +13,7 @@ Based of the Americas
 - Marsh
 - Bamboo Wetlands
 
-##Terra Solaris
+## Terra Solaris
 
 Based off Eastern Asia
 
@@ -21,7 +21,7 @@ Based off Eastern Asia
 - Sugi Forest
 - Bamboo Wetlands
 
-##Terra Flava
+## Terra Flava
 
 Based off South Asia and Iran area, and autumn biomes
 
@@ -32,7 +32,7 @@ Based off South Asia and Iran area, and autumn biomes
 - Drylands
 - Wooded Drylands
 
-##Terra Laeta
+## Terra Laeta
 
 Based off Europe and Africa
 
