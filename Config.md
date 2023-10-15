@@ -1,5 +1,5 @@
 <details> 
-<summary>Default File<summary/>
+<summary>Default File</summary>
 {
   "biomes": {
     "has_sugi_forest": true,
