@@ -1,5 +1,6 @@
-
-`{
+<details> 
+<summary>Default File<summary/>
+{
   "biomes": {
     "has_sugi_forest": true,
     "has_eroded_river": true,
@@ -25,7 +26,8 @@
     "deepslate_generator": true,
     "calcite_generator": true
   }
-}`
+}
+<details/>
 
 # Regions
 Within the Nature's Spirit Config, there is an option for config editing region weights, each region contains a certain set of biomes.
