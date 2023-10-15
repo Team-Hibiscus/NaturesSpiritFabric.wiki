@@ -1,6 +1,6 @@
 <details> 
 <summary>Default File</summary>
-`{
+```{
   "biomes": {
     "has_sugi_forest": true,
     "has_eroded_river": true,
@@ -26,7 +26,7 @@
     "deepslate_generator": true,
     "calcite_generator": true
   }
-}`
+}```
 </details>
 
 # Regions
