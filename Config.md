@@ -1,3 +1,4 @@
+# Regions
 Within the Nature's Spirit Config, there is an option for config editing region weights, each region contains a certain set of biomes.
 
 ## Terra Ferax
