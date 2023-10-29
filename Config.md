@@ -16,6 +16,7 @@ Based of the Americas
 - Lively Dunes
 - Marsh
 - Bamboo Wetlands
+- Tropical Shores
 
 ## Terra Solaris
 
@@ -24,6 +25,7 @@ Based off Eastern Asia
 - Wisteria Forest
 - Sugi Forest
 - Bamboo Wetlands
+- Tropical Shores
 
 ## Terra Flava
 
@@ -35,6 +37,7 @@ Based off South Asia and Iran area, and autumn biomes
 - Aspen Forest
 - Drylands
 - Wooded Drylands
+- Tropical Shores
 
 ## Terra Laeta
 
@@ -45,3 +48,4 @@ Based off Europe and Africa
 - Lavender Fields
 - Drylands
 - Occasional Wooded Drylands
+- Occasional Tropical Shores
