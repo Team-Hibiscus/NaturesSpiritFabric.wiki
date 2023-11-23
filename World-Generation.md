@@ -40,11 +40,11 @@ A biome with various evergreen trees, particularly larch.
 
 ## Alpine Clearings
 A sparse version of Coniferous Coverts.
-https://cdn.discordapp.com/attachments/720351099789246546/1177358591364190208/2023-11-23_14.47.09.png?ex=657237a2&is=655fc2a2&hm=40200ec409ff8696f712b862577a132747e46aed732f5bb5684e2f6f7e7ab7bf&
+![image](https://cdn.discordapp.com/attachments/720351099789246546/1177358591364190208/2023-11-23_14.47.09.png?ex=657237a2&is=655fc2a2&hm=40200ec409ff8696f712b862577a132747e46aed732f5bb5684e2f6f7e7ab7bf&)
 
 ## Boreal Taiga & Tundra
 A very cold version of the Coniferous Coverts.
-https://cdn.discordapp.com/attachments/720351099789246546/1177358644157882388/2023-11-23_14.48.18.png?ex=657237af&is=655fc2af&hm=d55980c7332c1d1e88c0b573fcff40113bfc84826a898025c58ae38a7a96fa29&
+![image](https://cdn.discordapp.com/attachments/720351099789246546/1177358644157882388/2023-11-23_14.48.18.png?ex=657237af&is=655fc2af&hm=d55980c7332c1d1e88c0b573fcff40113bfc84826a898025c58ae38a7a96fa29&)
 
 
 # Desert Biomes  
