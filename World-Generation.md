@@ -32,19 +32,26 @@ This is a sparse version of the Fir Forest featuring frigid grass.
 
 ## Redwood Forests
 A biome with Redwood Trees and scattered rocks.
-![image](https://cdn.discordapp.com/attachments/720351099789246546/1177348419359096842/2023-11-18_12.49.48.png?ex=65722e29&is=655fb929&hm=ca739a742f5df8e84709a45d3b3eca974108220932e0bb3314ec2c605856d33b&)
+
+![image_2023-11-23_215420459](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/00433a71-2bc9-4ee6-b02b-1b08f284b54c)
+
 
 ## Coniferous Coverts
 A biome with various evergreen trees, particularly larch.
-![image](https://cdn.discordapp.com/attachments/720351099789246546/1177354433584173180/2023-11-23_15.01.59.png?ex=657233c3&is=655fbec3&hm=e798904a8944fd4add12c4cffcc0ce02d30de149c8395b37a299911fca8851b2&)
+
+![image_2023-11-23_215356723](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/afcdf256-7300-47a2-b767-10918b301ae8)
+
 
 ## Alpine Clearings
 A sparse version of Coniferous Coverts.
-![image](https://cdn.discordapp.com/attachments/720351099789246546/1177358591364190208/2023-11-23_14.47.09.png?ex=657237a2&is=655fc2a2&hm=40200ec409ff8696f712b862577a132747e46aed732f5bb5684e2f6f7e7ab7bf&)
+
+![image_2023-11-23_215324570](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/36740b5a-1431-40ab-8a4d-e06b2c1d56e8)
+
 
 ## Boreal Taiga & Tundra
 A very cold version of the Coniferous Coverts.
-![image](https://cdn.discordapp.com/attachments/720351099789246546/1177358644157882388/2023-11-23_14.48.18.png?ex=657237af&is=655fc2af&hm=d55980c7332c1d1e88c0b573fcff40113bfc84826a898025c58ae38a7a96fa29&)
+
+![image_2023-11-23_215249769](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/0625f532-8c16-4970-9ae3-db9bc9557565)
 
 
 # Desert Biomes  
@@ -107,7 +114,8 @@ Now with Willow Trees, Cattails, Lotus flowers, and ponds upon the surface.
 ## Wisteria Forest  
 Features many plants such as the Anemone, Gardenias, Wisteria Trees, and more.
 
-![image](https://cdn.discordapp.com/attachments/720351099789246546/1177354371655282761/2023-11-23_15.03.28.png?ex=657233b4&is=655fbeb4&hm=88e909a0da01548242e1f78e71b478c3878cc8128c89aa614665d0c1a2761dbb&)
+![image_2023-11-23_215510327](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/eac8093e-2830-4e35-a079-fed9186ddeaf)
+
 
 ## Wisteria Village
 
@@ -118,7 +126,7 @@ Features many plants such as the Anemone, Gardenias, Wisteria Trees, and more.
 These biomes generate together and feature a kaolin-travertine layer, olive trees, cypress trees, and cedar trees.
 
 ## Xeric Plains
-![image](https://cdn.discordapp.com/attachments/720351099789246546/1177348914014326804/2023-11-09_11.36.32.png?ex=65722e9f&is=655fb99f&hm=28486fb4090157b79ab69aee11c7fe3f6ae66984e1838e8a0b8c215fff34d063&)
+![2023-11-09_11 36 32](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/77bceed2-5a57-4381-b62d-9d07e1c1ef9f)
 
 ## Cypress Fields  
 ![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/968267fa-b3a6-4f5d-b09e-5d65794a1832)
@@ -146,7 +154,8 @@ A biome with Chalk as its main core, spawns typically near coasts of high elevat
 
 ## Tropical Shores
 A biome featuring pink sand, beach grass, and coconut trees.
-![image](https://cdn.discordapp.com/attachments/720351099789246546/1177348980024291448/2023-10-28_23.13.28.png?ex=65722eae&is=655fb9ae&hm=8e21dc6b46a23f10a5b2f8701f70ed1c3463d5fb7bb6d848b1080840d35000e8&)
+
+![image_2023-11-23_215720042](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/ebb865f7-da04-4e65-a0c7-58215fd2f4aa)
 
 
 # Misc Biomes  
