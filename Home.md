@@ -33,3 +33,4 @@ For translating Nature's Spirit, we have setup a [Crowdin](https://crowdin.com/p
 |fr_fr|Arbazzu|[aroubadzu](https://twitter.com/aroubadzu "Arbz Twitter")|
 |zh_tw|Ovich|[OvichTheMarten](https://twitter.com/OvichTheMarten)|
 |it_it|Eravan|eravern (on discord)|
+|ru_ru|1lyDory|1lydory (on discord)|
