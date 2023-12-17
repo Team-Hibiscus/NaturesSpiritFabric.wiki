@@ -1,5 +1,5 @@
 
-[Default Configs](https://github.com/Team-Hibiscus/NatureSpirit/files/12910489/natures_spirit.json)
+[Default Configs](https://github.com/Team-Hibiscus/NaturesSpirit/files/13694859/natures_spirit_1.3.0.json)
 
 # Regions
 Within the Nature's Spirit Config, there is an option for config editing region weights, each region contains a certain set of biomes.
