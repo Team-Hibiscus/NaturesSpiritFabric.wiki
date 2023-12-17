@@ -92,6 +92,21 @@ A biome featuring sandy soil, Ghaf trees, and pink sandstone based off India, Ir
 
 ![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/3e858d38-a25d-4427-aa80-762213c7763c)
 
+## Scorched Dunes
+A biome with red sand, sandy soil, and kaolin
+
+![image](https://github.com/Team-Hibiscus/NaturesSpirit/assets/85321665/6799783e-1343-42f6-8896-e4b3e7fbcbb7)
+
+## Arid Savanna
+A biome with sandy soil, kaolin, and acacia trees
+
+![image](https://github.com/Team-Hibiscus/NaturesSpirit/assets/85321665/e3ca7e3d-37ab-4850-893a-c4af6a47f9b8)
+
+## Savanna
+A biome with Oat Grass, Acacia Trees, and Kaolin
+
+![image](https://github.com/Team-Hibiscus/NaturesSpirit/assets/85321665/0962edf9-8e89-44a8-b3ca-ed1510d274f5)
+
 
 # Wetland Biomes  
 These biomes typically generate together aside from Wisteria Forests.
@@ -164,6 +179,11 @@ A biome featuring pink sand, beach grass, and coconut trees.
 A biome with Sugi Trees and scattered boulders.
 
 ![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/93be068d-6434-464d-85b2-65a495132164)
+
+## Blooming Sugi Forest
+A biome with Sugi Trees and Cherry Trees
+
+![image](https://github.com/Team-Hibiscus/NaturesSpirit/assets/85321665/43e934be-4f8f-408d-add7-cf3c48130d87)
 
 
 Credits to https://twitter.com/EvokerGuy for some of the screenshots
