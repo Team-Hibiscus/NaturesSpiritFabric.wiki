@@ -26,6 +26,7 @@ Based off Eastern Asia
 - Wisteria Forest
 - Sugi Forest
 - Bamboo Wetlands
+- Blooming Sugi Forest
 - Tropical Shores
 
 ## Terra Flava
