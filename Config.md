@@ -17,6 +17,7 @@ Based of the Americas
 - Marsh
 - Bamboo Wetlands
 - Tropical Shores
+- Oak Savanna
 
 ## Terra Solaris
 
@@ -41,11 +42,27 @@ Based off South Asia and Iran area, and autumn biomes
 
 ## Terra Laeta
 
-Based off Europe and Africa
+Based off Europe and the Meditarannean
 
 - Cypress Fields
+- Xeric Plains
 - Carnation Fields
 - Lavender Fields
 - Drylands
-- Occasional Wooded Drylands
+- Alpine Clearings
+- Alpine Highlands
+- Coniferous Coverts
+- Amber Coverts
 - Occasional Tropical Shores
+
+## Terra Mater
+
+Based off of Africa
+
+- Shrubland
+- Flowering Shrubland
+- Scorched Dunes
+- Arid Savanna
+- Tropical Basin
+- Sparse Tropical Woods
+- Tropical Woods
