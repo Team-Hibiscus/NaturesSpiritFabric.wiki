@@ -1,7 +1,7 @@
 # Autumn Biomes  
 These biomes typically generate with each other and have similar flora.
 ## Aspen Forest  
-Featuring Aspen Trees, Flaxen Ferns, and Marigold Flowers
+Featuring Aspen Trees, Flaxen Ferns, Rooted Dirt, and Marigold Flowers
 
 ![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/07c10c3b-e3a7-4665-ab0e-46ceddbd470a)
 
@@ -173,6 +173,19 @@ A biome featuring pink sand, beach grass, and coconut trees.
 ![image_2023-11-23_215720042](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/ebb865f7-da04-4e65-a0c7-58215fd2f4aa)
 
 
+# Tropical Biomes
+
+## Tropical Woods
+Featuring Mahogany Trees and Helvola Flowers
+
+![image](https://github.com/Team-Hibiscus/NaturesSpirit/assets/85321665/f84d2d75-e41f-4eef-b468-39199c5fddda)
+
+## Tropical Basin
+Flooded version of Tropical Woods
+
+![image](https://github.com/Team-Hibiscus/NaturesSpirit/assets/85321665/cdd7c3ad-72ca-4769-800c-097fbaada2c7)
+
+
 # Misc Biomes  
 
 ## Sugi Forest  
@@ -184,6 +197,16 @@ A biome with Sugi Trees and scattered boulders.
 A biome with Sugi Trees and Cherry Trees
 
 ![image](https://github.com/Team-Hibiscus/NaturesSpirit/assets/85321665/43e934be-4f8f-408d-add7-cf3c48130d87)
+
+## Shrubland
+A biome with acacia bushes and melic grass.
+
+![image](https://github.com/Team-Hibiscus/NaturesSpirit/assets/85321665/1217fb86-f19a-44cb-a6d6-04cfb17df76a)
+
+## Flowering Shrubland
+Shrubland with flowers like Protea, Blue Bulbs, and Ruby Blossoms.
+
+![image](https://github.com/Team-Hibiscus/NaturesSpirit/assets/85321665/96a5f8e7-c81b-464e-8e82-2bf09652f226)
 
 
 Credits to https://twitter.com/EvokerGuy for some of the screenshots
