@@ -77,6 +77,9 @@ These are villages which generate in any of the 4 previously mentioned biomes ma
 
 ![image](https://github.com/Team-Hibiscus/NatureSpirit/assets/85321665/8d47fb5c-9a1d-4280-ae91-dd32725e02e6)
 
+## Chaparral
+A biome with oak trees and bushes alongside succulents and sandy soil.
+
 ## Wooded Badlands  
 Now Feature Fir Trees!
 
