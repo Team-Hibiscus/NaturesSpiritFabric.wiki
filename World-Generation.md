@@ -205,6 +205,11 @@ Flooded version of Tropical Woods
 
 ![image](https://github.com/Team-Hibiscus/NaturesSpirit/assets/85321665/cdd7c3ad-72ca-4769-800c-097fbaada2c7)
 
+## Jungle
+The jungle biome is updated with more unique jungle trees, lush ferns, and terracotta!
+
+![image](https://github.com/Team-Hibiscus/NaturesSpirit/assets/85321665/322380c4-2129-4cf1-b833-92c415e9facf)
+
 
 # Misc Biomes  
 
