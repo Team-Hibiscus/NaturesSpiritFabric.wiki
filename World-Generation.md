@@ -107,6 +107,26 @@ A biome with Oat Grass, Acacia Trees, and Kaolin
 
 ![image](https://github.com/Team-Hibiscus/NaturesSpirit/assets/85321665/0962edf9-8e89-44a8-b3ca-ed1510d274f5)
 
+## Arid Highlands
+A cold biome with sand and chert.
+
+![image](https://github.com/Team-Hibiscus/NaturesSpirit/assets/85321665/8c0fb4ed-11bd-4cf7-ad49-68bde7081f77)
+
+## Shrubby Highlands
+A cold biome with grass and sandy soil.
+
+![image](https://github.com/Team-Hibiscus/NaturesSpirit/assets/85321665/1667303b-fa34-4b19-8c70-efdb3fd7063d)
+
+## Woody Highlands
+A cold biome with larch and fir trees.
+
+![image](https://github.com/Team-Hibiscus/NaturesSpirit/assets/85321665/7863246e-72d2-4cad-85a8-e3a317f14f06)
+
+## Blooming Highlands
+A cold biome with flowers and chert.
+
+![image](https://github.com/Team-Hibiscus/NaturesSpirit/assets/85321665/51854fea-e8a1-4a62-8ef3-9a49375ff578)
+
 
 # Wetland Biomes  
 These biomes typically generate together aside from Wisteria Forests.
