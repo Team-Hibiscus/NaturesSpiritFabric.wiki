@@ -1,5 +1,5 @@
 
-[Default Configs](https://github.com/Team-Hibiscus/NaturesSpirit/files/13694859/natures_spirit_1.3.0.json)
+[Default Configs](https://github.com/Team-Hibiscus/NaturesSpirit/files/13826694/natures_spirit_1.4.0.json)
 
 # Regions
 Within the Nature's Spirit Config, there is an option for config editing region weights, each region contains a certain set of biomes.
@@ -17,17 +17,22 @@ Based of the Americas
 - Marsh
 - Bamboo Wetlands
 - Tropical Shores
+- Chaparral
 - Oak Savanna
 
 ## Terra Solaris
 
-Based off Eastern Asia
+Based off Eastern Asia and Central Asia
 
 - Wisteria Forest
 - Sugi Forest
 - Bamboo Wetlands
 - Blooming Sugi Forest
 - Tropical Shores
+- Flowering Highlands
+- Arid Highlands
+- Shrubby Highlands
+- Woody Highlands
 
 ## Terra Flava
 
